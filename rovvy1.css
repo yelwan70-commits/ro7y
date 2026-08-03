@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+    font-weight: lighter;
+    text-align: center;
+}
+body{
+    background-color: papayawhip;
+}
+h1{
+    color: black;
+    margin: 30px ;
+}
+h1::after{
+    content: "❤️❤️";
+}
+a{
+    margin: 70px;
+    margin-top: 60px;
+    color: pink;
+    border: 2px solid pink;
+    padding: 10px 25px;
+    border-radius: 50px;
+    background-color: pink;
+}
+a:hover{
+    color:white ;
+}
+nav h2{
+    margin: 40px;
+}
+nav h2::before{
+    content: "💕";
+}
+nav h2::after{
+    content: "💕";
+}
+nav img{
+    width: 800px;
+    height: 600px;
+    margin: 20px;
+}
+p::after{
+content: "❤️❤️❤️❤️";
+}
+p{
+    margin-right: 400px;
+    margin-left: 400px;
+}

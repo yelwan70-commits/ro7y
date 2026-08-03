@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 170px;
+    font-family:'Courier New', Courier, monospace;
+    font-size: larger;
+    font-weight: lighter;
+}
+body{
+background-color:papayawhip;
+
+}
+h1{
+    margin-bottom:100px;
+    color: black;
+}
+h1::after{
+    content:"💕" ;
+}
+h1::before{
+    content: "💕";
+}
+div a{
+    border: 2px solid brown;
+color: white;
+background-color: brown;
+padding:5px 90px ;
+border-radius: 50px;
+}
+div a::after{
+    content: "❤️";
+}
+div a::before{
+    content: "❤️";
+}
+a:hover{
+    color: yellow;
+}
